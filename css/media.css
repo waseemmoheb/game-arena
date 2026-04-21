@@ -1,0 +1,195 @@
+
+
+@media screen and (min-width: 576px) {
+.nav-buttom{
+    padding-top: 20px;
+    border-top: 1px solid rgba(147, 147, 147, 0.42);
+}
+
+.what-card{
+    padding-block: 1.3rem;
+}
+
+.what-card h5{
+
+    font-size: 1.3rem;
+}
+
+.what-img-card{
+padding-bottom: 1rem;
+   height: 14rem;
+}
+
+
+
+
+}
+
+@media screen and (min-width: 768px) {
+
+.what-card{
+    padding-block: 1.3rem;
+}
+
+.what-card h5{
+
+    font-size: 1.3rem;
+}
+
+.what-img-card{
+padding-bottom: 2rem;
+   height: 15rem;
+}
+
+
+
+
+
+}
+
+@media screen and (min-width: 992px) {
+
+.nav-buttom{
+    padding-top: 0px;
+    border: none;
+}
+.hero-content h1{
+font-size: 3rem;
+}
+
+.hero-content-left{
+    width: 50%;
+}
+
+.hero-content-right{
+    width: 50%;
+}
+
+.start-btn{
+    padding: 1rem 2rem;
+    width: fit-content;
+    margin: 0;
+}
+.watch-btn{
+    padding: 1rem 2rem;
+    width: fit-content;
+}
+
+.hero-content-right{
+    height:20rem;
+}
+
+.what-card{
+    padding-block: 2rem;
+}
+
+.what-card h5{
+
+    font-size: 1.5rem;
+}
+
+.what-img-card{
+padding-bottom: 2rem;
+   height: 17rem;
+}
+
+
+}
+
+@media screen and (min-width: 1200px) {
+
+
+.what-card{
+    padding-block: 2.5rem;
+}
+
+.what-card h5{
+
+    font-size: 1.5rem;
+}
+
+.what-img-card{
+padding-bottom: 2rem;
+   height: 18rem;
+}
+.player-card{
+    width: 300px;
+}
+
+}
+
+@media screen and (min-width: 1400px) {
+
+
+.hero-content h1{
+font-size: 3.75rem;
+}
+
+.hero-content-right{
+    height:24rem;
+}
+.hero-content-right-active h5{
+
+    font-size: 1.25rem;
+
+}
+.hero-content-right-active p{
+
+    font-size: .75rem;
+
+}
+
+.latest-head h2 {
+    font-size: 3rem;
+    margin-bottom: 4rem;
+}
+
+
+.What-head h2{
+        font-size: 3rem;
+
+}
+
+.What-head h3, .What-head h3 span{
+        font-size: 2.5rem;
+
+}
+
+
+.what-card{
+    padding-block: 3rem;
+}
+
+.what-card h5{
+
+    font-size: 1.6rem;
+}
+
+.what-img-card{
+padding-bottom: 2rem;
+   height: 19rem;
+}
+
+
+.team-head h2{
+        font-size: 4rem;
+
+}
+
+
+.team-body{
+    padding-inline: 2rem;
+}
+
+
+
+.player-card{
+    width: 300px;
+}
+
+
+
+
+
+
+}
